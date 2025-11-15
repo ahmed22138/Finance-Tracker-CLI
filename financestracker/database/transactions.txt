@@ -1,0 +1,2 @@
+2025-11-15,income,Salary,20000000,iit
+2025-11-15,income,Business,60000000,e-c ommerce
